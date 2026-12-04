@@ -1,6 +1,6 @@
 # Lider Software
 
-> We build the software your company runs on: front end, back end, database, mobile apps and AI automation. Fully custom systems for companies of any size, in the United States, Europe and Latin America.
+> We build the software your company runs on: front end, back end, database, mobile apps and AI automation, fully custom for companies of any size.
 
 Lider Software is the custom software arm of Lider Commerce LTDA, a
 Brazilian company that designs, builds and operates software for other
