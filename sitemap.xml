@@ -331,4 +331,34 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://lidersoftware.com/automation-roi-calculator/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/automation-roi-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-roi-de-automatizacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-roi-de-automacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/automation-roi-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/es/calculadora-de-roi-de-automatizacion/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/automation-roi-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-roi-de-automatizacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-roi-de-automacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/automation-roi-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/pt/calculadora-de-roi-de-automacao/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/automation-roi-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-roi-de-automatizacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-roi-de-automacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/automation-roi-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
