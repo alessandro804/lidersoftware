@@ -272,36 +272,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lidersoftware.com/manual-process-cost-calculator/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://lidersoftware.com/tools/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/tools/"/>
@@ -328,6 +298,36 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/herramientas/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/ferramentas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/tools/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/manual-process-cost-calculator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-procesos-manuales/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-processos-manuais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/manual-process-cost-calculator/"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -508,6 +508,66 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-documentacion-de-procesos/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-documentacao-de-processos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/process-documentation-generator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/database-schema-generator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/database-schema-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-esquema-de-base-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-estrutura-de-banco-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/database-schema-generator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/es/generador-de-esquema-de-base-de-datos/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/database-schema-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-esquema-de-base-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-estrutura-de-banco-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/database-schema-generator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/pt/gerador-de-estrutura-de-banco-de-dados/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/database-schema-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-esquema-de-base-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-estrutura-de-banco-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/database-schema-generator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/json-api-generator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/json-api-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-api-json/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-api-json/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/json-api-generator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/es/generador-de-api-json/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/json-api-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-api-json/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-api-json/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/json-api-generator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/pt/gerador-de-api-json/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/json-api-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/generador-de-api-json/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/gerador-de-api-json/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/json-api-generator/"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
