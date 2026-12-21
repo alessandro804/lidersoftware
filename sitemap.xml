@@ -421,4 +421,64 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://lidersoftware.com/software-development-cost-calculator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/software-development-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-desarrollo-de-software/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-desenvolvimento-de-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/software-development-cost-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/es/calculadora-de-costo-de-desarrollo-de-software/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/software-development-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-desarrollo-de-software/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-desenvolvimento-de-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/software-development-cost-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/pt/calculadora-de-custo-de-desenvolvimento-de-software/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/software-development-cost-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/calculadora-de-costo-de-desarrollo-de-software/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/calculadora-de-custo-de-desenvolvimento-de-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/software-development-cost-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/build-vs-buy-software-calculator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/build-vs-buy-software-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/simulador-software-a-medida-o-estandar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/simulador-sistema-proprio-ou-pronto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/build-vs-buy-software-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/es/simulador-software-a-medida-o-estandar/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/build-vs-buy-software-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/simulador-software-a-medida-o-estandar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/simulador-sistema-proprio-ou-pronto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/build-vs-buy-software-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lidersoftware.com/pt/simulador-sistema-proprio-ou-pronto/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidersoftware.com/build-vs-buy-software-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidersoftware.com/es/simulador-software-a-medida-o-estandar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidersoftware.com/pt/simulador-sistema-proprio-ou-pronto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidersoftware.com/build-vs-buy-software-calculator/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
